@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 100vh;
+    padding: 50px 20px;
+    color: #e2e8f0;
+}
+
+h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 30px;
+    text-shadow: 0 0 20px rgba(99, 179, 237, 0.5);
+    letter-spacing: 1px;
+}
+
+table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+thead tr {
+    background: linear-gradient(90deg, #2b6cb0, #3182ce);
+}
+
+thead th {
+    padding: 14px 16px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    white-space: nowrap;
+}
+
+tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    transition: background 0.2s;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+tbody tr:hover {
+    background: rgba(99, 179, 237, 0.08);
+}
+
+tbody td {
+    padding: 12px 16px;
+    text-align: center;
+    font-size: 14px;
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    vertical-align: middle;
+}
+
+/* Номер */
+tbody td:first-child {
+    color: #63b3ed;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+/* Фото */
+tbody td img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid rgba(99, 179, 237, 0.3);
+    display: block;
+    margin: 0 auto;
+}
+
+/* Назва товару */
+tbody td:nth-child(3) {
+    font-weight: 600;
+    color: #fff;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Категорія */
+tbody td:nth-child(4) {
+    color: #90cdf4;
+    font-size: 13px;
+}
+
+/* Ціна */
+tbody td:nth-child(5) {
+    color: #68d391;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Замовник */
+tbody td:nth-child(7) {
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Телефон */
+tbody td:nth-child(8) {
+    color: #a0aec0;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Статус */
+.status {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.status.delivered {
+    background: rgba(72, 187, 120, 0.15);
+    color: #68d391;
+    border: 1px solid rgba(72, 187, 120, 0.35);
+}
+
+.status.pending {
+    background: rgba(237, 185, 58, 0.15);
+    color: #f6d060;
+    border: 1px solid rgba(237, 185, 58, 0.35);
+}
+
+.status.shipping {
+    background: rgba(99, 179, 237, 0.15);
+    color: #63b3ed;
+    border: 1px solid rgba(99, 179, 237, 0.35);
+}
+
+.status.cancelled {
+    background: rgba(245, 101, 101, 0.15);
+    color: #fc8181;
+    border: 1px solid rgba(245, 101, 101, 0.35);
+}
